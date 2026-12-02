@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/XYZ1024-alt/git-by/releases/download/v0.1.0/git-by_0.1.0_windows_amd64.zip",
+            "bin": [
+                "git-by.exe"
+            ],
+            "hash": "018e640c46cbd092deaf2597d93c8c081c3088313a892f3ef8fc4573088dc269"
+        },
+        "arm64": {
+            "url": "https://github.com/XYZ1024-alt/git-by/releases/download/v0.1.0/git-by_0.1.0_windows_arm64.zip",
+            "bin": [
+                "git-by.exe"
+            ],
+            "hash": "30b6593703f134bcf09ee211ad1835fce2fa3fdb2315656bd8b373bd1f0dd5d9"
+        }
+    },
+    "homepage": "https://github.com/XYZ1024-alt/git-by",
+    "license": "MIT",
+    "description": "Git subcommand for multi-agent AI coding provenance via Git Trailers"
+}

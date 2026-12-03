@@ -1,19 +1,19 @@
 {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/XYZ1024-alt/git-by/releases/download/v1.0.0/git-by_1.0.0_windows_amd64.zip",
+            "url": "https://github.com/XYZ1024-alt/git-by/releases/download/v1.0.1/git-by_1.0.1_windows_amd64.zip",
             "bin": [
                 "git-by.exe"
             ],
-            "hash": "35d30547fb951dd4e81d572fb3c0ce26fe17ee0881dae3788b148d482916ad84"
+            "hash": "af80b91a8cef30640f9d034fee4ad6efff07152114ef85875d68f95d4dff5684"
         },
         "arm64": {
-            "url": "https://github.com/XYZ1024-alt/git-by/releases/download/v1.0.0/git-by_1.0.0_windows_arm64.zip",
+            "url": "https://github.com/XYZ1024-alt/git-by/releases/download/v1.0.1/git-by_1.0.1_windows_arm64.zip",
             "bin": [
                 "git-by.exe"
             ],
-            "hash": "6a63f5f141f185ea090ec4d8e5adb4eb479cb62cc98e79d319b23df05ce55c04"
+            "hash": "f0875e99be371f21cb0b4c21370f0ae67fbe05463e0f7974000d4fb41b83e790"
         }
     },
     "homepage": "https://github.com/XYZ1024-alt/git-by",

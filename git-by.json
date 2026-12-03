@@ -1,22 +1,22 @@
 {
-    "version": "0.1.0",
+    "version": "1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/XYZ1024-alt/git-by/releases/download/v0.1.0/git-by_0.1.0_windows_amd64.zip",
+            "url": "https://github.com/XYZ1024-alt/git-by/releases/download/v1.0.0/git-by_1.0.0_windows_amd64.zip",
             "bin": [
                 "git-by.exe"
             ],
-            "hash": "018e640c46cbd092deaf2597d93c8c081c3088313a892f3ef8fc4573088dc269"
+            "hash": "35d30547fb951dd4e81d572fb3c0ce26fe17ee0881dae3788b148d482916ad84"
         },
         "arm64": {
-            "url": "https://github.com/XYZ1024-alt/git-by/releases/download/v0.1.0/git-by_0.1.0_windows_arm64.zip",
+            "url": "https://github.com/XYZ1024-alt/git-by/releases/download/v1.0.0/git-by_1.0.0_windows_arm64.zip",
             "bin": [
                 "git-by.exe"
             ],
-            "hash": "30b6593703f134bcf09ee211ad1835fce2fa3fdb2315656bd8b373bd1f0dd5d9"
+            "hash": "6a63f5f141f185ea090ec4d8e5adb4eb479cb62cc98e79d319b23df05ce55c04"
         }
     },
     "homepage": "https://github.com/XYZ1024-alt/git-by",
     "license": "MIT",
-    "description": "Git subcommand for multi-agent AI coding provenance via Git Trailers"
+    "description": "Zero-agent-intrusion PATH Git shim and passive provenance probes for multi-agent workflows"
 }
